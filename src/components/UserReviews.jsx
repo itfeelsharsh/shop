@@ -549,7 +549,7 @@ function UserReviews() {
                     >
                       {isSubmittingNewReview ? (
                         <span className="flex items-center">
-                          <span className="w-4 h-4 border-2 border-white border-t-transparent rounded-full animate-spin mr-2"></span>
+                          <BrandLoader size={18} inline className="mr-2" />
                           Submitting...
                         </span>
                       ) : (

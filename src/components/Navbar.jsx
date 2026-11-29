@@ -1,3 +1,4 @@
+import BrandLoader from "./BrandLoader";
 import React, { Fragment, useState, useEffect, useMemo } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { Menu, Transition } from '@headlessui/react';
@@ -449,7 +450,7 @@ export default function Navbar() {
               <div className="bg-white/80 border border-gray-100 rounded-[28px] p-5 shadow-xl backdrop-blur-md">
                 {isSearchLoading ? (
                   <div className="flex flex-col items-center py-10 gap-2">
-                    <div className="w-6 h-6 border-2 border-gray-900 border-t-transparent rounded-full animate-spin"></div>
+                    <BrandLoader size={48} />
                     <span className="text-xs text-gray-400 font-bold uppercase tracking-wider">Caching Collection...</span>
                   </div>
                 ) : searchQuery ? (

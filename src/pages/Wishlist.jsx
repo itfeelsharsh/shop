@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from 'react';
+import BrandLoader from '../components/BrandLoader';
 import { useSelector, useDispatch } from 'react-redux';
 import { setWishlistItems, 
 // eslint-disable-next-line no-unused-vars
@@ -150,7 +151,7 @@ function Wishlist() {
   if (loading) {
     return (
       <div className="container mx-auto px-2 py-8 flex items-center justify-center min-h-[60vh]">
-        <div className="animate-spin rounded-full h-12 w-12 border-t-2 border-b-2 border-blue-600"></div>
+        <BrandLoader size={150} />
       </div>
     );
   }
@@ -208,7 +209,7 @@ function Wishlist() {
           >
             {clearLoading ? (
               <>
-                <span className="w-3 h-3 border-2 border-red-600 border-t-transparent rounded-full animate-spin mr-2"></span>
+                <BrandLoader size={16} inline className="mr-2" />
                 Clearing...
               </>
             ) : (
@@ -318,7 +319,7 @@ function Wishlist() {
                 >
                   {clearLoading ? (
                     <>
-                      <span className="w-4 h-4 border-2 border-white border-t-transparent rounded-full animate-spin mr-2"></span>
+                      <BrandLoader size={18} inline className="mr-2" />
                       Clearing...
                     </>
                   ) : (

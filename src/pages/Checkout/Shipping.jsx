@@ -4,6 +4,7 @@ import { auth, db } from '../../firebase/config';
 import { doc, getDoc, updateDoc } from 'firebase/firestore';
 import { useAuthState } from 'react-firebase-hooks/auth';
 import countriesStatesData from '../../../src/countriesStates.json'; 
+import BrandLoader from '../../components/BrandLoader';
 
 function CheckoutShipping() {
   const [user, loadingAuth, errorAuth] = useAuthState(auth);
@@ -227,7 +228,7 @@ function CheckoutShipping() {
           >
             {loading ? (
               <div className="flex items-center justify-center">
-                <div className="h-5 w-5 border-t-2 border-b-2 border-white rounded-full animate-spin mr-2"></div>
+                <BrandLoader size={20} inline className="mr-2" />
                 <span>Processing...</span>
               </div>
             ) : (

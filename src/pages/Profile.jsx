@@ -534,7 +534,7 @@ function MyAccount() {
 
                       {ordersLoading ? (
                         <div className="flex justify-center py-20">
-                          <div className="animate-spin rounded-full h-8 w-8 border-t-2 border-b-2 border-[#D32F2F]"></div>
+                          <BrandLoader size={110} />
                         </div>
                       ) : orders.length === 0 ? (
                         <div className="bg-gray-50/50 rounded-3xl p-12 text-center border border-dashed border-gray-200 space-y-4">
@@ -631,7 +631,7 @@ function MyAccount() {
 
                       {ordersLoading ? (
                         <div className="flex justify-center py-20">
-                          <div className="animate-spin rounded-full h-8 w-8 border-t-2 border-b-2 border-[#D32F2F]"></div>
+                          <BrandLoader size={110} />
                         </div>
                       ) : orders.filter(o => o.status === 'Shipped' || o.status === 'Delivered').length === 0 ? (
                         <div className="bg-gray-50/50 rounded-3xl p-12 text-center border border-gray-150 space-y-4">
@@ -728,7 +728,7 @@ function MyAccount() {
 
                       {wishlistHookLoading ? (
                         <div className="flex justify-center py-20">
-                          <div className="animate-spin rounded-full h-8 w-8 border-t-2 border-b-2 border-[#D32F2F]"></div>
+                          <BrandLoader size={110} />
                         </div>
                       ) : hookWishlistItems.length === 0 ? (
                         <div className="bg-gray-50/50 rounded-3xl p-12 text-center border border-dashed border-gray-200 space-y-4">

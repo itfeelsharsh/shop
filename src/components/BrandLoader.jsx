@@ -15,7 +15,7 @@ const BrandLoader = ({ size = 160, className = '', inline = false }) => {
         alt=""
         aria-hidden="true"
         draggable={false}
-        className="pointer-events-none select-none"
+        className={`pointer-events-none select-none ${className}`}
         style={{ width: size, height: size, objectFit: 'contain' }}
       />
     );

@@ -9,6 +9,7 @@ import VisaLogo from '../../assets/visa.png';
 import MasterCardLogo from '../../assets/mastercard.png';
 import RuPayLogo from '../../assets/rupay.png';
 import AMEXLogo from '../../assets/amex.png';
+import BrandLoader from '../../components/BrandLoader';
 
 /**
  * Checkout Payment Component
@@ -476,7 +477,7 @@ function CheckoutPayment() {
               >
                 {loading ? (
                   <div className="flex items-center justify-center">
-                    <div className="h-5 w-5 border-t-2 border-b-2 border-white rounded-full animate-spin mr-2"></div>
+                    <BrandLoader size={20} inline className="mr-2" />
                     <span>Processing...</span>
                   </div>
                 ) : (

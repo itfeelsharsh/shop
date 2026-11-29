@@ -7,6 +7,7 @@ import { useGoogleReCaptcha } from 'react-google-recaptcha-v3';
 import { m } from "framer-motion";
 import { Lock, Eye, EyeOff, CheckCircle2, AlertCircle, Mail, ArrowRight } from 'lucide-react';
 import Button from "../components/Button";
+import BrandLoader from "../components/BrandLoader";
 
 function PasswordReset() {
   const [email, setEmail] = useState('');
@@ -203,7 +204,7 @@ function PasswordReset() {
           {verifyingCode ? (
             /* Verifying Link State */
             <div className="text-center py-10">
-              <div className="animate-spin rounded-full h-10 w-10 border-t-2 border-b-2 border-[#D32F2F] mx-auto mb-4"></div>
+              <BrandLoader size={130} className="mb-2" />
               <h3 className="text-lg font-bold text-gray-900 mb-2">Verifying reset link...</h3>
               <p className="text-zinc-500 text-sm">Please hold on while we secure your authorization.</p>
             </div>

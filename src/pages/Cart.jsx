@@ -10,12 +10,12 @@ import {
   Trash2, 
   Minus, 
   Plus, 
-  Package,
-  Loader2
+  Package
 } from 'lucide-react';
 import { m } from 'framer-motion';
 import ProductCard from '../components/ProductCard';
 import Button from '../components/Button';
+import BrandLoader from '../components/BrandLoader';
 import { Helmet } from 'react-helmet-async';
 import { getItemOptionLabel, getUnitPrice } from '../utils/productOptions';
 
@@ -114,9 +114,8 @@ function Cart() {
 
   if (loading) {
     return (
-      <div className="flex flex-col justify-center items-center min-h-screen bg-gradient-to-br from-gray-50 via-white to-gray-50">
-        <Loader2 className="w-12 h-12 text-gray-900 animate-spin mb-4" />
-        <p className="text-gray-600">Loading cart...</p>
+      <div className="flex min-h-screen items-center justify-center bg-gradient-to-br from-gray-50 via-white to-gray-50">
+        <BrandLoader size={170} />
       </div>
     );
   }

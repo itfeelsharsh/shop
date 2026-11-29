@@ -13,6 +13,7 @@ import {
   Timestamp
 } from 'firebase/firestore';
 import { Star, AlertCircle } from 'lucide-react';
+import BrandLoader from './BrandLoader';
 
 /**
  * ProductReviewForm component allows users to submit reviews for products
@@ -296,7 +297,7 @@ function ProductReviewForm({ productId, onReviewSubmitted }) {
         >
           {isSubmitting ? (
             <>
-              <span className="inline-block animate-spin mr-2">⟳</span>
+              <BrandLoader size={18} inline className="mr-2" />
               Submitting...
             </>
           ) : (
