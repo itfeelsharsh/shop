@@ -23,7 +23,7 @@ function LegalDisclaimer() {
 
         <h2>2. No real payments take place</h2>
         <p>
-          All payment flows on this Website run in Razorpay <strong>test mode</strong>. No real money is charged, held or transferred. Test card numbers and UPI or wallet details published by Razorpay for testing may be used to simulate checkout. Any card number you enter that is not a Razorpay test credential will not be processed by the Website.
+          All payment flows on this Website open a secure payment <strong>popup in test mode</strong>. No real money is charged, held or transferred. Test card numbers and UPI or wallet details published for testing may be used to simulate checkout. Any card number you enter that is not a valid test credential will not be processed by the Website.
         </p>
 
         <h2>3. No real products or shipments</h2>

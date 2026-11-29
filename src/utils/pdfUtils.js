@@ -468,7 +468,7 @@ export const createReceiptTemplate = (order, containerId) => {
                </div>
                 <div style="margin-bottom: 8px;">
                   <strong style="color: #1d1d1f;">Method:</strong>
-                  <span style="margin-left: 8px;">${(order.payment?.method === 'Razorpay' || order.payment?.method === 'Card') ? 'Razorpay' : (order.payment?.method || 'Razorpay')}</span>
+                  <span style="margin-left: 8px;">${(order.payment?.method === 'Razorpay' || order.payment?.method === 'Card') ? 'Online Payment' : (order.payment?.method || 'Online Payment')}</span>
                 </div>
                 ${(order.payment?.method === 'Razorpay' || order.payment?.method === 'Card') ? `
                   <div style="margin-bottom: 8px;">

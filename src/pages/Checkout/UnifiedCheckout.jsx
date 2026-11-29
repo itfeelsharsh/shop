@@ -937,14 +937,13 @@ function UnifiedCheckout() {
         >
           <BrandLoader size={150} className="mb-2" />
           <div className="relative w-16 h-16 mx-auto mb-6">
-            <div className="absolute inset-0 rounded-full border-4 border-red-50"></div>
             <div className="absolute inset-0 rounded-full border-4 border-t-[#D32F2F] border-r-transparent border-b-transparent border-l-transparent animate-spin"></div>
             <div className="absolute inset-[22px] rounded-full bg-[#D32F2F] shadow-md shadow-red-900/20 animate-pulse"></div>
           </div>
 
-          <h2 className="text-2xl font-bold mb-2 tracking-tight text-gray-900">Razorpay is confirming…</h2>
+          <h2 className="text-2xl font-bold mb-2 tracking-tight text-gray-900">Confirming your payment…</h2>
           <p className="text-gray-500 text-sm leading-relaxed">
-            Please keep this page open while we finish.
+            The secure payment popup is finishing up. Please keep this page open.
           </p>
         </m.div>
       </div>

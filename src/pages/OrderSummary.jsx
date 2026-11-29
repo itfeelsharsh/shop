@@ -755,13 +755,13 @@ function OrderSummary() {
                       </div>
                       <p className="font-medium mt-1">
                         {order?.payment?.method === 'Razorpay'
-                          ? 'Razorpay'
+                          ? 'Online Payment'
                           : (order?.payment?.details?.upiId
                               ? `UPI (${order?.payment?.details?.upiId})`
-                              : (order?.payment?.method || 'Razorpay'))}
+                              : (order?.payment?.method || 'Online Payment'))}
                       </p>
                       <p className="text-green-600 text-sm font-medium">
-                        Payment ID: {paymentId || order?.payment?.transactionId || 'Razorpay'}
+                        Payment ID: {paymentId || order?.payment?.transactionId || '—'}
                       </p>
                     </div>
                   </div>
