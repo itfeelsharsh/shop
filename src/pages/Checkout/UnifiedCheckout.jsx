@@ -7,7 +7,7 @@ import { doc, getDoc, updateDoc, collection, getDocs, query, where } from 'fireb
 import { useAuthState } from 'react-firebase-hooks/auth';
 import { applyCoupon, removeCoupon, removePurchasedFromCart, updateQuantity, removeFromCart } from '../../redux/cartSlice';
 import countriesStatesData from '../../countriesStates.json';
-import { ShoppingBag, Truck, CreditCard, CheckCircle, ChevronRight, ChevronLeft, Tag, X } from 'lucide-react';
+import { ShoppingBag, CheckCircle, ChevronRight, ChevronLeft, Tag, X } from 'lucide-react';
 import { toast } from 'react-toastify';
 import { Helmet } from 'react-helmet-async';
 import OrderConfirmation from '../../components/OrderConfirmation';
@@ -17,6 +17,7 @@ import { GoogleReCaptchaProvider, useGoogleReCaptcha } from 'react-google-recapt
 import Button from '../../components/Button';
 import { sweepRazorpayTestModeRibbon } from '../../utils/razorpayRemover';
 import BrandLoader from '../../components/BrandLoader';
+import CheckoutSteps from '../../components/CheckoutSteps';
 import { getItemOptionLabel, getUnitPrice } from '../../utils/productOptions';
 
 
@@ -970,27 +971,7 @@ function UnifiedCheckout() {
             animate={{ opacity: 1, y: 0 }}
             className="shrink-0 border-b border-gray-100 px-2 py-3 sm:px-6 sm:py-4 md:px-8"
           >
-            <div className="mx-auto flex max-w-3xl items-center justify-between">
-              {[
-                { key: 1, label: 'Summary', Icon: ShoppingBag },
-                { key: 2, label: 'Shipping', Icon: Truck },
-                { key: 3, label: 'Payment', Icon: CreditCard },
-              ].map((step, index, all) => (
-                <React.Fragment key={step.key}>
-                  <div className={`flex flex-col items-center ${currentStep >= step.key ? 'text-gray-900' : 'text-gray-400'}`}>
-                    <div className={`mb-1 flex h-8 w-8 items-center justify-center rounded-full transition-all sm:h-9 sm:w-9 ${
-                      currentStep >= step.key ? 'border border-[#D32F2F] bg-[#D32F2F] text-white shadow-md' : 'bg-gray-200 text-gray-500'
-                    }`}>
-                      <step.Icon size={16} />
-                    </div>
-                    <span className="text-[11px] font-semibold sm:text-xs">{step.label}</span>
-                  </div>
-                  {index < all.length - 1 && (
-                    <div className={`mx-2 h-0.5 flex-1 rounded-full transition-all sm:mx-4 ${currentStep >= step.key + 1 ? 'bg-[#D32F2F]' : 'bg-gray-200'}`}></div>
-                  )}
-                </React.Fragment>
-              ))}
-            </div>
+            <CheckoutSteps currentStep={currentStep} />
           </m.div>
 
           <div className="grid grid-cols-1 lg:min-h-0 lg:flex-1 lg:grid-cols-3">
